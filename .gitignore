@@ -1,0 +1,8 @@
+node_modules/
+_probe.mjs
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+examples/dsh-spike/evidence-*.jsonl
+examples/dsh-spike/evidence.jsonl
+.gate-summary.json

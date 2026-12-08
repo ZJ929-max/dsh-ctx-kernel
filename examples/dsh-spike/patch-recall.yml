@@ -1,0 +1,25 @@
+# Single authorized online test: ctx_recall tool.
+- id: agent-default-model
+  name: '@deepseek-ai/dsh-agent-default-model'
+  config:
+    provider: xiaomi
+    model: mimo-v2.6-flash
+
+- id: llm-pi-ai
+  name: '@deepseek-ai/dsh-llm-pi-ai'
+  config:
+    providers:
+      xiaomi:
+        apiKeyEnv: XIAOMI_API_KEY
+
+- insert:
+    - id: ctx-kernel
+      name: 'file:///<PROJECT>/src/plugin.mjs'
+      config:
+        mode: observe
+        windowTokens: 200000
+        storagePath: '<PROJECT>/examples/dsh-spike/ctxk-ledger-recall.sqlite'
+        evidencePath: '<PROJECT>/examples/dsh-spike/evidence-recall.jsonl'
+        tools:
+          - { name: read, kind: read, pathFrom: file_path }
+          - { name: write, kind: write, pathFrom: file_path }

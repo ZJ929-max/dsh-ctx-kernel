@@ -1,0 +1,10 @@
+# Bundle patch for dsh-ctx-kernel.
+# Ships disabled-safe defaults: observe mode + empty tool table means the plugin
+# logs one warning and does nothing until the profile configures its tools.
+- insert:
+    - id: ctx-kernel
+      name: dsh-ctx-kernel/plugin
+      config:
+        mode: observe
+        windowTokens: 200000
+        tools: []

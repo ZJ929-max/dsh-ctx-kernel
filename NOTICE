@@ -1,0 +1,19 @@
+ctx-kernel
+Copyright (c) 2026 ctx-kernel contributors
+Licensed under the MIT License.
+
+This project contains material derived from third-party open-source projects:
+
+1. Agent-Memory-CREMATOR (https://github.com/zman406986/Agent-Memory-CREMATOR)
+   Copyright (c) zman406986
+   Licensed under the Apache License, Version 2.0.
+   Derived portions: deterministic removal proof semantics (stale read,
+   superseded reread, duplicate bytes, empty search episode), receipt shape.
+
+2. dsh-compaction-weave (https://github.com/NightFrost42/dsh-compaction-weave)
+   Licensed under the MIT License.
+   Derived portions: none at v0.1 (design reference only).
+
+3. dsh-lcm (https://github.com/zy-xyz/dsh-lcm)
+   Licensed under the MIT License.
+   Derived portions: none at v0.1 (anchor schema reference only).
