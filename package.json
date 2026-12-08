@@ -1,0 +1,34 @@
+{
+  "name": "dsh-ctx-kernel",
+  "version": "0.1.21",
+  "private": false,
+  "type": "module",
+  "description": "Deterministic pre-compaction context hygiene for DeepSeek Harness: removes proven-dead tool output before compaction, with a byte-exact recall ledger.",
+  "main": "./src/plugin.mjs",
+  "exports": {
+    ".": "./src/plugin.mjs",
+    "./plugin": "./src/plugin.mjs",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "docs",
+    "NOTICE",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "audit": "node scripts/audit-no-hardcode.mjs","audit:exports": "node scripts/audit-dead-exports.mjs","audit:docs": "node scripts/audit-docs.mjs","audit:network": "node scripts/audit-network.mjs","audit:fs": "node scripts/audit-fs.mjs","self-test": "node scripts/self-test.mjs"
+  },
+  "license": "MIT"
+}
